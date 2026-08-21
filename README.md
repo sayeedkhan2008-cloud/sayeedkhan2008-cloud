@@ -43,7 +43,9 @@ AgentFlow360 is currently maintained in a private engineering repository. Public
 
 ## Research and knowledge
 
-My research and knowledge work spans agentic AI, enterprise architecture, AI governance, cloud platforms, engineering systems, and emerging interoperability standards. A public, version-controlled knowledge hub is planned; it will be linked only after reviewed content is available.
+My research and knowledge work spans agentic AI, enterprise architecture, AI governance, cloud platforms, engineering systems, and emerging interoperability standards.
+
+- [Professional Knowledge Hub](https://github.com/sayeedkhan2008-cloud/knowledge-hub) — reviewed notes and reference material for AI engineering, architecture, governance, cloud, and research
 
 ## Engineering domains
 
